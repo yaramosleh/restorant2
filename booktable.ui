@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>booktable</class>
+ <widget class="QWidget" name="booktable">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1314</width>
+    <height>863</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QFrame" name="frame">
+   <property name="geometry">
+    <rect>
+     <x>460</x>
+     <y>290</y>
+     <width>341</width>
+     <height>301</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QFrame{background-color:#5A0F1C;
+border-radius:25px;
+padding:2px 5px;
+}</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Shape::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Shadow::Raised</enum>
+   </property>
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QLabel" name="label">
+      <property name="font">
+       <font>
+        <pointsize>24</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+      </property>
+      <property name="text">
+       <string>Book a table</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="label_2">
+      <property name="font">
+       <font>
+        <pointsize>16</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+      </property>
+      <property name="text">
+       <string>Guests</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QSpinBox" name="spinBox">
+      <property name="styleSheet">
+       <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #b33a3a;
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #000000;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #b33a3a;
+    border-bottom: 1px solid #b33a3a;
+    background-color: #f5d0d0;
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #b33a3a;
+    background-color: #f5d0d0;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #b33a3a;
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #b33a3a;
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #e6a3a3;
+}   </string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="label_3">
+      <property name="font">
+       <font>
+        <pointsize>16</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+      </property>
+      <property name="text">
+       <string>Date</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QDateEdit" name="dateEdit">
+      <property name="styleSheet">
+       <string notr="true">QDateEdit{
+    background-color: #ffffff;
+    border: 2px solid #b33a3a;
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #000000;
+}
+
+/* السهمين (up/down buttons) */
+QDateEdit::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #b33a3a;
+    border-bottom: 1px solid #b33a3a;
+    background-color: #f5d0d0;
+    border-top-right-radius: 6px;
+}
+
+QDateEdit::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #b33a3a;
+    background-color: #f5d0d0;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QDateEdit::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #b33a3a;
+}
+
+QDateEdit::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #b33a3a;
+}
+
+/* لما تدوس */
+QDateEdit::up-button:pressed,
+QDateEdit::down-button:pressed {
+    background-color: #e6a3a3;
+}   ممكن تخليه حاجه زي كده بس نفس اللون الاحمر الغامق اللي كنت عامله</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="label_4">
+      <property name="font">
+       <font>
+        <pointsize>16</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+      </property>
+      <property name="text">
+       <string>Time</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTimeEdit" name="timeEdit">
+      <property name="styleSheet">
+       <string notr="true">QTimeEdit{
+    background-color: #ffffff;
+    border: 2px solid #b33a3a;
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #000000;
+}
+
+/* السهمين (up/down buttons) */
+QTimeEdit::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #b33a3a;
+    border-bottom: 1px solid #b33a3a;
+    background-color: #f5d0d0;
+    border-top-right-radius: 6px;
+}
+
+QTimeEdit::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #b33a3a;
+    background-color: #f5d0d0;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QTImeEdit::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #b33a3a;
+}
+
+QTimeEdit::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #b33a3a;
+}
+
+/* لما تدوس */
+QTimeEdit::up-button:pressed,
+QTimeEdit::down-button:pressed {
+    background-color: #e6a3a3;
+}   ممكن تخليه حاجه زي كده بس نفس اللون الاحمر الغامق اللي كنت عامله</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="pushButton">
+      <property name="font">
+       <font>
+        <pointsize>-1</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background-color: #d4a373;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    color: black;
+}
+
+QPushButton:hover {
+    background-color: #c4935f;
+}
+
+QPushButton:pressed {
+    background-color: #a47148;
+}</string>
+      </property>
+      <property name="text">
+       <string>confirm booking</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

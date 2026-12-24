@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>order</class>
+ <widget class="QWidget" name="order">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1253</width>
+    <height>672</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QStackedWidget" name="stackedWidget">
+   <property name="geometry">
+    <rect>
+     <x>190</x>
+     <y>50</y>
+     <width>821</width>
+     <height>551</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: white;</string>
+   </property>
+   <property name="currentIndex">
+    <number>0</number>
+   </property>
+   <widget class="QWidget" name="page">
+    <property name="styleSheet">
+     <string notr="true">background-color: #F2E8D5;</string>
+    </property>
+    <widget class="QLabel" name="logoLabel">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>10</y>
+       <width>151</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #4B2A20;
+font-size: 20px;
+font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>name rest</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="orderTitleLabel">
+     <property name="geometry">
+      <rect>
+       <x>270</x>
+       <y>30</y>
+       <width>281</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #4B2A20;
+font-size: 28px;
+font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>Order Details</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QFrame" name="mainCard">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>100</y>
+       <width>591</width>
+       <height>421</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: white;</string>
+     </property>
+     <property name="frameShape">
+      <enum>QFrame::Shape::StyledPanel</enum>
+     </property>
+     <property name="frameShadow">
+      <enum>QFrame::Shadow::Raised</enum>
+     </property>
+     <widget class="QLabel" name="nameLabel">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>30</y>
+        <width>301</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: #F6E9C7;
+font-size: 16px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Name</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="nameEdit">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>60</y>
+        <width>221</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D9B15D;
+    border-radius: 12px;
+    padding: 8px 12px;
+    color: #4B2A20;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #F2C96B;
+}</string>
+      </property>
+      <property name="placeholderText">
+       <string>Input</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="phoneLabel">
+      <property name="geometry">
+       <rect>
+        <x>270</x>
+        <y>30</y>
+        <width>121</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: #F6E9C7;
+font-size: 16px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Phone Number</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="phoneEdit">
+      <property name="geometry">
+       <rect>
+        <x>270</x>
+        <y>60</y>
+        <width>291</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D9B15D;
+    border-radius: 12px;
+    padding: 8px 12px;
+    color: #4B2A20;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #F2C96B;
+}</string>
+      </property>
+      <property name="placeholderText">
+       <string>Input</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="addressLabel">
+      <property name="geometry">
+       <rect>
+        <x>220</x>
+        <y>140</y>
+        <width>63</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: #F6E9C7;
+font-size: 16px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Address</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="addressEdit">
+      <property name="geometry">
+       <rect>
+        <x>70</x>
+        <y>200</y>
+        <width>421</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D9B15D;
+    border-radius: 12px;
+    padding: 8px 12px;
+    color: #4B2A20;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #F2C96B;
+}</string>
+      </property>
+      <property name="placeholderText">
+       <string>Enter your address</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="confirmOrderButton">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>310</y>
+        <width>261</width>
+        <height>66</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background-color: transparent;
+    border: 2px solid #D9B15D;
+    border-radius: 18px;
+    color: #F6E9C7;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 18px;
+    min-height: 42px;
+}
+
+QPushButton:hover {
+    background-color: rgba(217, 177, 93, 0.12);
+    border: 2px solid #FFD66B;
+}
+
+QPushButton:hover {
+    background-color: #6B1E2F;
+    border: 2px solid #FFD66B;
+}</string>
+      </property>
+      <property name="text">
+       <string>Confirm Order</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="backToMenuButton">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>310</y>
+        <width>241</width>
+        <height>66</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background-color: transparent;
+    border: 2px solid #D9B15D;
+    border-radius: 18px;
+    color: #F6E9C7;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 18px;
+    min-height: 42px;
+}
+
+QPushButton:hover {
+    background-color: rgba(217, 177, 93, 0.12);
+    border: 2px solid #FFD66B;
+}</string>
+      </property>
+      <property name="text">
+       <string>Back to Menu</string>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="page_2"/>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,3354 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1324</width>
+    <height>898</height>
+   </rect>
+  </property>
+  <property name="font">
+   <font>
+    <family>Segoe UI</family>
+    <pointsize>10</pointsize>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+    font-family: &quot;Segoe UI&quot;;
+    color: #4B2A20;
+}
+
+QWidget#centralwidget,
+QWidget#loginpage,
+QWidget#menuPage,
+QWidget#orderPage,
+QWidget#receiptPage,
+QWidget#booktablePage {
+    background-color: #F2E8D5;
+}
+
+QLabel {
+    background: transparent;
+    color: #4B2A20;
+}
+
+QFrame#mainCard {
+    background-color: #5B1525;
+    border-radius: 28px;
+}
+
+QLineEdit,
+QDateEdit,
+QTimeEdit,
+QSpinBox {
+    background-color: #FFFFFF;
+    border: 1px solid #D9B15D;
+    border-radius: 12px;
+    padding: 6px 10px;
+    color: #4B2A20;
+    min-height: 28px;
+}
+
+QPushButton,
+QToolButton {
+    background-color: #5B1525;
+    border: 2px solid #D9B15D;
+    border-radius: 16px;
+    color: #F6E9C7;
+    font-weight: bold;
+    padding: 8px 16px;
+}
+
+QPushButton:hover,
+QToolButton:hover {
+    background-color: #6B1E2F;
+    border-color: #FFD66B;
+}
+
+QToolButton#orderToolButton,
+QToolButton#reserveToolButton {
+    border-radius: 75px;
+    min-width: 150px;
+    min-height: 150px;
+}
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">QWidget {
+    background-color: #f3f0f7;
+}</string>
+   </property>
+   <widget class="QStackedWidget" name="stackedWidget">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>20</y>
+      <width>1121</width>
+      <height>641</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>550</width>
+      <height>500</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QWidget {
+    background-color: #f3f0f7;
+}</string>
+    </property>
+    <property name="currentIndex">
+     <number>4</number>
+    </property>
+    <widget class="QWidget" name="loginpage">
+     <widget class="QFrame" name="mainCard_5">
+      <property name="geometry">
+       <rect>
+        <x>290</x>
+        <y>60</y>
+        <width>551</width>
+        <height>511</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>500</width>
+        <height>500</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #4C2C82;   /* نفس درجة الصورة */
+    border-radius: 25px;
+</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::Shape::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Shadow::Raised</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_6">
+       <item>
+        <widget class="QLabel" name="label_6">
+         <property name="minimumSize">
+          <size>
+           <width>100</width>
+           <height>100</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>80</width>
+           <height>16777215</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">color: #2E1A47;</string>
+         </property>
+         <property name="text">
+          <string/>
+         </property>
+         <property name="pixmap">
+          <pixmap>../../../innovation_logo-removebg-preview.png</pixmap>
+         </property>
+         <property name="scaledContents">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_5">
+         <property name="styleSheet">
+          <string notr="true">font-size: 25px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>         welcome to innovation's cafeteria</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QWidget" name="widget" native="true"/>
+       </item>
+       <item>
+        <widget class="QLabel" name="nameLabel_5">
+         <property name="styleSheet">
+          <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>Name</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="nameEdit_5">
+         <property name="styleSheet">
+          <string notr="true">background-color: #FFFFFF;
+border: none;
+border-radius: 10px;
+padding: 6px 10px;
+color: #333333;
+font-size: 14px;</string>
+         </property>
+         <property name="placeholderText">
+          <string>Input</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="phoneLabel_5">
+         <property name="styleSheet">
+          <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>Phone Number</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="phoneEdit_5">
+         <property name="styleSheet">
+          <string notr="true">background-color: #FFFFFF;
+border: none;
+border-radius: 10px;
+padding: 6px 10px;
+color: #333333;
+font-size: 14px;</string>
+         </property>
+         <property name="placeholderText">
+          <string>Phone Number</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="horizontalLayout_5">
+         <item>
+          <widget class="QToolButton" name="orderToolButton_5">
+           <property name="minimumSize">
+            <size>
+             <width>150</width>
+             <height>150</height>
+            </size>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QToolButton {
+    background-color: transparent;        /* مهم: تبقى فاضية */
+    border: 3px solid white;              /* أبيض زي الصورة */
+    border-radius: 75px;                  /* دايرة */
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px;
+    outline: none;                        /* يشيل اللون الذهبي */
+}
+
+/* عند الوقوف */
+QToolButton:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 3px solid white;
+    color: white;
+}
+
+/* عند الضغط */
+QToolButton:pressed {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* إزالة أي تأثير تحديد */
+QToolButton:focus {
+    outline: none;
+    border: 3px solid white;
+}</string>
+           </property>
+           <property name="text">
+            <string>🛒
+Place Order</string>
+           </property>
+           <property name="toolButtonStyle">
+            <enum>Qt::ToolButtonStyle::ToolButtonTextOnly</enum>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="aiButton">
+           <property name="text">
+            <string>AI Assistant</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QToolButton" name="reserveToolButton_5">
+           <property name="minimumSize">
+            <size>
+             <width>150</width>
+             <height>150</height>
+            </size>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QToolButton {
+    background-color: transparent;        /* مهم: تبقى فاضية */
+    border: 3px solid white;              /* أبيض زي الصورة */
+    border-radius: 75px;                  /* دايرة */
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px;
+    outline: none;                        /* يشيل اللون الذهبي */
+}
+
+/* عند الوقوف */
+QToolButton:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 3px solid white;
+    color: white;
+}
+
+/* عند الضغط */
+QToolButton:pressed {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* إزالة أي تأثير تحديد */
+QToolButton:focus {
+    outline: none;
+    border: 3px solid white;
+}</string>
+           </property>
+           <property name="text">
+            <string>🪑
+Book a Table</string>
+           </property>
+           <property name="toolButtonStyle">
+            <enum>Qt::ToolButtonStyle::ToolButtonTextOnly</enum>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QLabel" name="logback">
+      <property name="geometry">
+       <rect>
+        <x>-18</x>
+        <y>0</y>
+        <width>1111</width>
+        <height>661</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>550</width>
+        <height>500</height>
+       </size>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="pixmap">
+       <pixmap>../../../Untitled design.jpg</pixmap>
+      </property>
+      <property name="scaledContents">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <zorder>logback</zorder>
+     <zorder>mainCard_5</zorder>
+    </widget>
+    <widget class="QWidget" name="menuPage">
+     <widget class="QFrame" name="frame">
+      <property name="geometry">
+       <rect>
+        <x>290</x>
+        <y>100</y>
+        <width>550</width>
+        <height>500</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>550</width>
+        <height>500</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background: qlineargradient(
+        x1:0, y1:0, x2:0, y2:1,
+        stop:0 #4b2a7f,
+        stop:1 #3b1f63
+    );
+    border-radius: 25px;</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::Shape::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Shadow::Raised</enum>
+      </property>
+      <widget class="QLabel" name="label_25">
+       <property name="geometry">
+        <rect>
+         <x>240</x>
+         <y>-10</y>
+         <width>51</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font-size: 16px;
+font-weight: bold;
+color: #ffffff;</string>
+       </property>
+       <property name="text">
+        <string>MEALS</string>
+       </property>
+      </widget>
+      <widget class="QFrame" name="frame_12">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>20</y>
+         <width>451</width>
+         <height>60</height>
+        </rect>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>60</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>16777215</width>
+         <height>60</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #FBF9F6;
+border-radius: 10px;
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Shape::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <widget class="QTextBrowser" name="textBrowser_5">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>0</y>
+          <width>256</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>-1</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #2E1A47;
+font-weight: bold;
+font-size: 15px;</string>
+        </property>
+        <property name="sizeAdjustPolicy">
+         <enum>QAbstractScrollArea::SizeAdjustPolicy::AdjustIgnored</enum>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:15px; font-weight:700; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;SIRLION STEAK&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QTextBrowser" name="textBrowser_6">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>20</y>
+          <width>291</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>-1</pointsize>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #6E6E6E;
+font-size: 11px;
+</string>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:11px; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:6pt; font-weight:700;&quot;&gt;SERVED WITH CHIPS, PEAS, COLESLAW, GRILLED TOMATO, FRIED ONIONS &amp;amp; PEPPER SAUCE&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_26">
+        <property name="geometry">
+         <rect>
+          <x>300</x>
+          <y>20</y>
+          <width>63</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 14px;
+    font-weight: bold;
+</string>
+        </property>
+        <property name="text">
+         <string>500 LE</string>
+        </property>
+       </widget>
+       <widget class="QSpinBox" name="spinBox_24">
+        <property name="geometry">
+         <rect>
+          <x>370</x>
+          <y>10</y>
+          <width>71</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>50</width>
+          <height>44</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;        /* البنفسجي الأساسي */
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;  /* الخط الفاصل */
+    background-color: #EDE7F6;         /* بنفسجي فاتح */
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;   /* لون السهم */
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;      /* لون السهم */
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #D1C4E9;          /* أغمق شوية عند الضغط */
+}</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QFrame" name="frame_13">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>90</y>
+         <width>451</width>
+         <height>60</height>
+        </rect>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>60</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>16777215</width>
+         <height>60</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #FBF9F6;
+border-radius: 10px;
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Shape::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <widget class="QSpinBox" name="spinBox_25">
+        <property name="geometry">
+         <rect>
+          <x>370</x>
+          <y>10</y>
+          <width>71</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;        /* البنفسجي الأساسي */
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;  /* الخط الفاصل */
+    background-color: #EDE7F6;         /* بنفسجي فاتح */
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;   /* لون السهم */
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;      /* لون السهم */
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #D1C4E9;          /* أغمق شوية عند الضغط */
+}</string>
+        </property>
+       </widget>
+       <widget class="QTextBrowser" name="textBrowser_31">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>0</y>
+          <width>256</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>-1</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #2E1A47;
+font-weight: bold;
+font-size: 15px;</string>
+        </property>
+        <property name="sizeAdjustPolicy">
+         <enum>QAbstractScrollArea::SizeAdjustPolicy::AdjustIgnored</enum>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:15px; font-weight:700; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;BBQ GLAZED RIBS&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QTextBrowser" name="textBrowser_32">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>20</y>
+          <width>291</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>-1</pointsize>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #6E6E6E;
+font-size: 11px;</string>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:11px; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:6pt; font-weight:700;&quot;&gt;SERVED WITH CHIPS, COLESLAW, BBQ DIP &amp;amp; CORN ON THE TOP&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_27">
+        <property name="geometry">
+         <rect>
+          <x>310</x>
+          <y>20</y>
+          <width>41</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 14px;
+    font-weight: bold;
+</string>
+        </property>
+        <property name="text">
+         <string>300 LE</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QFrame" name="frame_14">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>160</y>
+         <width>451</width>
+         <height>60</height>
+        </rect>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>60</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>16777215</width>
+         <height>60</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #FBF9F6;
+border-radius: 10px;
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Shape::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <widget class="QTextBrowser" name="textBrowser_33">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>0</y>
+          <width>256</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>-1</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #2E1A47;
+font-weight: bold;
+font-size: 15px;</string>
+        </property>
+        <property name="sizeAdjustPolicy">
+         <enum>QAbstractScrollArea::SizeAdjustPolicy::AdjustIgnored</enum>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:15px; font-weight:700; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;CHICKEN WINGS &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QTextBrowser" name="textBrowser_34">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>20</y>
+          <width>291</width>
+          <height>61</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>-1</pointsize>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">  font-size: 10px;
+    color: gray;</string>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:10px; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:6pt; font-weight:700;&quot;&gt;SERVED WITH CHIPS, COLESLAW &amp;amp; COATED IN DYNAMITE SAUCE&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QSpinBox" name="spinBox_26">
+        <property name="geometry">
+         <rect>
+          <x>370</x>
+          <y>10</y>
+          <width>71</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;        /* البنفسجي الأساسي */
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;  /* الخط الفاصل */
+    background-color: #EDE7F6;         /* بنفسجي فاتح */
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;   /* لون السهم */
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;      /* لون السهم */
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #D1C4E9;          /* أغمق شوية عند الضغط */
+}</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_28">
+        <property name="geometry">
+         <rect>
+          <x>310</x>
+          <y>20</y>
+          <width>41</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 14px;
+    font-weight: bold;
+</string>
+        </property>
+        <property name="text">
+         <string>250 LE</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QFrame" name="frame_15">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>230</y>
+         <width>451</width>
+         <height>60</height>
+        </rect>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>60</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>16777215</width>
+         <height>60</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #FBF9F6;
+border-radius: 10px;
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Shape::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <widget class="QTextBrowser" name="textBrowser_35">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>0</y>
+          <width>256</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>-1</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #2E1A47;
+font-weight: bold;
+font-size: 15px;</string>
+        </property>
+        <property name="sizeAdjustPolicy">
+         <enum>QAbstractScrollArea::SizeAdjustPolicy::AdjustIgnored</enum>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:15px; font-weight:700; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;ORIGINAL COMBO&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QTextBrowser" name="textBrowser_36">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>20</y>
+          <width>291</width>
+          <height>61</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>-1</pointsize>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #6E6E6E;
+font-size: 11px;</string>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:11px; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:6pt; font-weight:700;&quot;&gt;1/4 ROAST CHICKEN, BBQ RIBS HALF RACK, CHIPS, COLESLAW&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_29">
+        <property name="geometry">
+         <rect>
+          <x>310</x>
+          <y>20</y>
+          <width>63</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 14px;
+    font-weight: bold;
+</string>
+        </property>
+        <property name="text">
+         <string>500 LE</string>
+        </property>
+       </widget>
+       <widget class="QSpinBox" name="spinBox_27">
+        <property name="geometry">
+         <rect>
+          <x>370</x>
+          <y>10</y>
+          <width>71</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;        /* البنفسجي الأساسي */
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;  /* الخط الفاصل */
+    background-color: #EDE7F6;         /* بنفسجي فاتح */
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;   /* لون السهم */
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;      /* لون السهم */
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #D1C4E9;          /* أغمق شوية عند الضغط */
+}</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QLabel" name="label_30">
+       <property name="geometry">
+        <rect>
+         <x>70</x>
+         <y>290</y>
+         <width>131</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font-size: 16px;
+font-weight: bold;
+color: #ffffff;</string>
+       </property>
+       <property name="text">
+        <string>APPETIZERS</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_31">
+       <property name="geometry">
+        <rect>
+         <x>390</x>
+         <y>290</y>
+         <width>71</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font-size: 16px;
+font-weight: bold;
+color: #ffffff;</string>
+       </property>
+       <property name="text">
+        <string>DRINKS</string>
+       </property>
+      </widget>
+      <widget class="QFrame" name="frame_16">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>320</y>
+         <width>241</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #FBF9F6;
+border-radius: 10px;
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Shape::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <widget class="QTextBrowser" name="textBrowser_37">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>0</y>
+          <width>121</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #2E1A47;
+font-weight: bold;
+font-size: 15px;</string>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:15px; font-weight:700; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt;&quot;&gt;FRIES&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_32">
+        <property name="geometry">
+         <rect>
+          <x>100</x>
+          <y>0</y>
+          <width>63</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 14px;
+    font-weight: bold;
+</string>
+        </property>
+        <property name="text">
+         <string>100 LE</string>
+        </property>
+       </widget>
+       <widget class="QSpinBox" name="spinBox_28">
+        <property name="geometry">
+         <rect>
+          <x>160</x>
+          <y>0</y>
+          <width>71</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;        /* البنفسجي الأساسي */
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;  /* الخط الفاصل */
+    background-color: #EDE7F6;         /* بنفسجي فاتح */
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;   /* لون السهم */
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;      /* لون السهم */
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #D1C4E9;          /* أغمق شوية عند الضغط */
+}</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QFrame" name="frame_17">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>360</y>
+         <width>241</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #FBF9F6;
+border-radius: 10px;
+
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Shape::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <widget class="QTextBrowser" name="textBrowser_38">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>0</y>
+          <width>121</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #2E1A47;
+font-weight: bold;
+font-size: 15px;</string>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:15px; font-weight:700; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:13px;&quot;&gt;NUGGETS&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_33">
+        <property name="geometry">
+         <rect>
+          <x>100</x>
+          <y>0</y>
+          <width>63</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 14px;
+    font-weight: bold;
+</string>
+        </property>
+        <property name="text">
+         <string>150 LE</string>
+        </property>
+       </widget>
+       <widget class="QSpinBox" name="spinBox_29">
+        <property name="geometry">
+         <rect>
+          <x>160</x>
+          <y>0</y>
+          <width>71</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;        /* البنفسجي الأساسي */
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;  /* الخط الفاصل */
+    background-color: #EDE7F6;         /* بنفسجي فاتح */
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;   /* لون السهم */
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;      /* لون السهم */
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #D1C4E9;          /* أغمق شوية عند الضغط */
+}</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QFrame" name="frame_18">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>400</y>
+         <width>241</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #FBF9F6;
+border-radius: 10px;
+
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Shape::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <widget class="QTextBrowser" name="textBrowser_39">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>0</y>
+          <width>121</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #2E1A47;
+font-weight: bold;
+font-size: 15px;</string>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:15px; font-weight:700; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:13px;&quot;&gt;SALAD&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_34">
+        <property name="geometry">
+         <rect>
+          <x>110</x>
+          <y>0</y>
+          <width>63</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 14px;
+    font-weight: bold;
+</string>
+        </property>
+        <property name="text">
+         <string>75 LE</string>
+        </property>
+       </widget>
+       <widget class="QSpinBox" name="spinBox_30">
+        <property name="geometry">
+         <rect>
+          <x>160</x>
+          <y>0</y>
+          <width>71</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;        /* البنفسجي الأساسي */
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;  /* الخط الفاصل */
+    background-color: #EDE7F6;         /* بنفسجي فاتح */
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;   /* لون السهم */
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;      /* لون السهم */
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #D1C4E9;          /* أغمق شوية عند الضغط */
+}</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QFrame" name="frame_19">
+       <property name="geometry">
+        <rect>
+         <x>300</x>
+         <y>320</y>
+         <width>241</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #FBF9F6;
+border-radius: 10px;
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Shape::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <widget class="QTextBrowser" name="textBrowser_40">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>0</y>
+          <width>121</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #2E1A47;
+font-weight: bold;
+font-size: 15px;</string>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:15px; font-weight:700; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:13px;&quot;&gt;ORANGE&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_35">
+        <property name="geometry">
+         <rect>
+          <x>110</x>
+          <y>0</y>
+          <width>51</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 14px;
+    font-weight: bold;
+</string>
+        </property>
+        <property name="text">
+         <string>100 LE</string>
+        </property>
+       </widget>
+       <widget class="QSpinBox" name="spinBox_31">
+        <property name="geometry">
+         <rect>
+          <x>160</x>
+          <y>0</y>
+          <width>71</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;        /* البنفسجي الأساسي */
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;  /* الخط الفاصل */
+    background-color: #EDE7F6;         /* بنفسجي فاتح */
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;   /* لون السهم */
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;      /* لون السهم */
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #D1C4E9;          /* أغمق شوية عند الضغط */
+}</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QFrame" name="frame_20">
+       <property name="geometry">
+        <rect>
+         <x>300</x>
+         <y>360</y>
+         <width>241</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #FBF9F6;
+border-radius: 10px;
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Shape::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <widget class="QTextBrowser" name="textBrowser_41">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>0</y>
+          <width>121</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #2E1A47;
+font-weight: bold;
+font-size: 15px;</string>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:15px; font-weight:700; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:13px;&quot;&gt;MANGO&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_36">
+        <property name="geometry">
+         <rect>
+          <x>110</x>
+          <y>0</y>
+          <width>63</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 14px;
+    font-weight: bold;
+</string>
+        </property>
+        <property name="text">
+         <string>100 LE</string>
+        </property>
+       </widget>
+       <widget class="QSpinBox" name="spinBox_32">
+        <property name="geometry">
+         <rect>
+          <x>160</x>
+          <y>0</y>
+          <width>71</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;        /* البنفسجي الأساسي */
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;  /* الخط الفاصل */
+    background-color: #EDE7F6;         /* بنفسجي فاتح */
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;   /* لون السهم */
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;      /* لون السهم */
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #D1C4E9;          /* أغمق شوية عند الضغط */
+}</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QFrame" name="frame_21">
+       <property name="geometry">
+        <rect>
+         <x>300</x>
+         <y>400</y>
+         <width>241</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #FBF9F6;
+border-radius: 10px;
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Shape::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <widget class="QTextBrowser" name="textBrowser_42">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>0</y>
+          <width>121</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #2E1A47;
+font-weight: bold;
+font-size: 15px;</string>
+        </property>
+        <property name="html">
+         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:15px; font-weight:700; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:13px;&quot;&gt;V COLA&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_37">
+        <property name="geometry">
+         <rect>
+          <x>120</x>
+          <y>0</y>
+          <width>63</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-size: 14px;
+    font-weight: bold;
+</string>
+        </property>
+        <property name="text">
+         <string>70 LE</string>
+        </property>
+       </widget>
+       <widget class="QSpinBox" name="spinBox_33">
+        <property name="geometry">
+         <rect>
+          <x>160</x>
+          <y>0</y>
+          <width>71</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;        /* البنفسجي الأساسي */
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;  /* الخط الفاصل */
+    background-color: #EDE7F6;         /* بنفسجي فاتح */
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;   /* لون السهم */
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;      /* لون السهم */
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #D1C4E9;          /* أغمق شوية عند الضغط */
+}</string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QPushButton" name="pushButton_3">
+       <property name="geometry">
+        <rect>
+         <x>70</x>
+         <y>458</y>
+         <width>90</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton {
+    background-color: #B0B0B0;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;   /* الحواف البيضاء */
+    padding: 6px 14px;
+}
+
+QPushButton:hover {
+    background-color: #9E9E9E;
+    border: 1px solid #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: #7E7E7E;
+    border: 1px solid #FFFFFF;
+}</string>
+       </property>
+       <property name="text">
+        <string>BACK</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushButton_4">
+       <property name="geometry">
+        <rect>
+         <x>390</x>
+         <y>458</y>
+         <width>90</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton {
+    background-color: #B0B0B0;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;   /* الحواف البيضاء */
+    padding: 6px 14px;
+}
+
+QPushButton:hover {
+    background-color: #9E9E9E;
+    border: 1px solid #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: #7E7E7E;
+    border: 1px solid #FFFFFF;
+}</string>
+       </property>
+       <property name="text">
+        <string>FINISH</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QLabel" name="label_38">
+      <property name="geometry">
+       <rect>
+        <x>310</x>
+        <y>-30</y>
+        <width>68</width>
+        <height>33</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"> font-size: 25px;
+    font-weight: bold;
+    color: #3e2c23;</string>
+      </property>
+      <property name="text">
+       <string>Menu</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>510</x>
+        <y>20</y>
+        <width>101</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+color: #2E1A47;
+font-weight: bold;
+font-size: 28px;</string>
+      </property>
+      <property name="text">
+       <string>Menu</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="menuback">
+      <property name="geometry">
+       <rect>
+        <x>-30</x>
+        <y>-40</y>
+        <width>1161</width>
+        <height>751</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>550</width>
+        <height>500</height>
+       </size>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="pixmap">
+       <pixmap>../../../Untitled design.jpg</pixmap>
+      </property>
+      <property name="scaledContents">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <zorder>menuback</zorder>
+     <zorder>frame</zorder>
+     <zorder>label_38</zorder>
+     <zorder>label_2</zorder>
+    </widget>
+    <widget class="QWidget" name="aiPage">
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <widget class="QFrame" name="aiCard">
+      <property name="geometry">
+       <rect>
+        <x>190</x>
+        <y>70</y>
+        <width>721</width>
+        <height>491</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #4C2C82;   /* نفس درجة الصورة */
+    border-radius: 25px;
+</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::Shape::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Shadow::Raised</enum>
+      </property>
+      <widget class="QTextBrowser" name="chatBrowser">
+       <property name="geometry">
+        <rect>
+         <x>110</x>
+         <y>30</y>
+         <width>501</width>
+         <height>311</height>
+        </rect>
+       </property>
+       <property name="accessibleName">
+        <string/>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QTextBrowser {
+    background-color: #FFFFFF;
+    border: 1px solid #D9B15D;
+    border-radius: 14px;
+    padding: 8px;
+    color: #4B2A20;
+    font-size: 14px;
+}</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="messageEdit">
+       <property name="geometry">
+        <rect>
+         <x>240</x>
+         <y>380</y>
+         <width>251</width>
+         <height>46</height>
+        </rect>
+       </property>
+       <property name="accessibleName">
+        <string/>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #FFFFFF;
+border: 1px solid #D9B15D;
+border-radius: 12px;
+padding: 8px 12px;
+color: #4B2A20;</string>
+       </property>
+       <property name="placeholderText">
+        <string>Type your message here...</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="sendButton">
+       <property name="geometry">
+        <rect>
+         <x>520</x>
+         <y>390</y>
+         <width>90</width>
+         <height>29</height>
+        </rect>
+       </property>
+       <property name="accessibleName">
+        <string/>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #D9B15D;
+border: none;
+border-radius: 12px;
+color: #4B2A20;
+font-weight: bold;
+padding: 8px 16px;</string>
+       </property>
+       <property name="text">
+        <string>Send</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="backButton">
+       <property name="geometry">
+        <rect>
+         <x>120</x>
+         <y>390</y>
+         <width>90</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="accessibleName">
+        <string/>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: transparent;
+border: 2px solid #D9B15D;
+border-radius: 12px;
+color: #F6E9C7;
+font-weight: bold;
+padding: 8px 16px;</string>
+       </property>
+       <property name="text">
+        <string>Back</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QLabel" name="label_4">
+      <property name="geometry">
+       <rect>
+        <x>440</x>
+        <y>30</y>
+        <width>211</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="accessibleName">
+       <string>aiTitleLabel</string>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: #4B2A20;
+font-size: 24px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>AI Assistant</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="orderPage">
+     <property name="styleSheet">
+      <string notr="true">QWidget {
+    background-color: #f3f0f7;
+}</string>
+     </property>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>310</x>
+        <y>-50</y>
+        <width>68</width>
+        <height>33</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true"> font-size: 25px;
+    font-weight: bold;
+    color: #3e2c23;</string>
+      </property>
+      <property name="text">
+       <string>Menu</string>
+      </property>
+     </widget>
+     <widget class="QStackedWidget" name="stackedWidget_2">
+      <property name="geometry">
+       <rect>
+        <x>-20</x>
+        <y>0</y>
+        <width>1101</width>
+        <height>711</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #f3f0f7;
+</string>
+      </property>
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <widget class="QWidget" name="page_9">
+       <property name="styleSheet">
+        <string notr="true">background-color: #F2E8D5;</string>
+       </property>
+       <widget class="QLabel" name="orderTitleLabel">
+        <property name="geometry">
+         <rect>
+          <x>420</x>
+          <y>50</y>
+          <width>281</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">
+
+font-weight: bold;
+font-size: 28px;
+background-color: transparent;
+border: none;
+color: rgb(26, 26, 92); /* نفس لون الكتابة الحالي تقريبًا */</string>
+        </property>
+        <property name="text">
+         <string>Order Details</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignmentFlag::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QFrame" name="mainCard_6">
+        <property name="geometry">
+         <rect>
+          <x>300</x>
+          <y>120</y>
+          <width>581</width>
+          <height>500</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>550</width>
+          <height>500</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background: qlineargradient(
+        x1:0, y1:0, x2:0, y2:1,
+        stop:0 #4b2a7f,
+        stop:1 #3b1f63
+    );
+    border-radius: 25px;</string>
+        </property>
+        <property name="frameShape">
+         <enum>QFrame::Shape::StyledPanel</enum>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Shadow::Raised</enum>
+        </property>
+        <widget class="QLabel" name="nameLabel_6">
+         <property name="geometry">
+          <rect>
+           <x>30</x>
+           <y>30</y>
+           <width>301</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>Name</string>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="nameEdit_6">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>60</y>
+           <width>221</width>
+           <height>46</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D9B15D;
+    border-radius: 12px;
+    padding: 8px 12px;
+    color: #4B2A20;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #F2C96B;
+}</string>
+         </property>
+         <property name="placeholderText">
+          <string>Input</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="phoneLabel_6">
+         <property name="geometry">
+          <rect>
+           <x>270</x>
+           <y>30</y>
+           <width>121</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>Phone Number</string>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="phoneEdit_6">
+         <property name="geometry">
+          <rect>
+           <x>270</x>
+           <y>60</y>
+           <width>291</width>
+           <height>46</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D9B15D;
+    border-radius: 12px;
+    padding: 8px 12px;
+    color: #4B2A20;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #F2C96B;
+}</string>
+         </property>
+         <property name="placeholderText">
+          <string>Input</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="addressLabel">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>120</y>
+           <width>81</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>Address</string>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="addressEdit">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>150</y>
+           <width>551</width>
+           <height>46</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D9B15D;
+    border-radius: 12px;
+    padding: 8px 12px;
+    color: #4B2A20;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #F2C96B;
+}</string>
+         </property>
+         <property name="placeholderText">
+          <string>Enter your address</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="confirmOrderButton">
+         <property name="geometry">
+          <rect>
+           <x>310</x>
+           <y>420</y>
+           <width>261</width>
+           <height>66</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background-color: #B0B0B0;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;   /* الحواف البيضاء */
+    padding: 6px 14px;
+}
+
+QPushButton:hover {
+    background-color: #9E9E9E;
+    border: 1px solid #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: #7E7E7E;
+    border: 1px solid #FFFFFF;
+}</string>
+         </property>
+         <property name="text">
+          <string>Confirm Order</string>
+         </property>
+        </widget>
+        <widget class="QPushButton" name="backToMenuButton">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>420</y>
+           <width>241</width>
+           <height>66</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background-color: #B0B0B0;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;   /* الحواف البيضاء */
+    padding: 6px 14px;
+}
+
+QPushButton:hover {
+    background-color: #9E9E9E;
+    border: 1px solid #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: #7E7E7E;
+    border: 1px solid #FFFFFF;
+}</string>
+         </property>
+         <property name="text">
+          <string>Back to Menu</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="addressLabel_2">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>210</y>
+           <width>131</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>Street name</string>
+         </property>
+        </widget>
+        <widget class="QLabel" name="addressLabel_3">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>310</y>
+           <width>201</width>
+           <height>20</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>Apartment number</string>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="addressEdit_2">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>250</y>
+           <width>551</width>
+           <height>46</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D9B15D;
+    border-radius: 12px;
+    padding: 8px 12px;
+    color: #4B2A20;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #F2C96B;
+}</string>
+         </property>
+         <property name="placeholderText">
+          <string>Enter your address</string>
+         </property>
+        </widget>
+        <widget class="QLineEdit" name="addressEdit_3">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>350</y>
+           <width>551</width>
+           <height>46</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D9B15D;
+    border-radius: 12px;
+    padding: 8px 12px;
+    color: #4B2A20;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #F2C96B;
+}</string>
+         </property>
+         <property name="placeholderText">
+          <string>Enter your address</string>
+         </property>
+        </widget>
+       </widget>
+       <widget class="QLabel" name="orderback">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>-10</y>
+          <width>1121</width>
+          <height>661</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>550</width>
+          <height>500</height>
+         </size>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>../../../Untitled design.jpg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <zorder>orderback</zorder>
+       <zorder>mainCard_6</zorder>
+       <zorder>orderTitleLabel</zorder>
+      </widget>
+      <widget class="QWidget" name="page_10"/>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="booktablePage&#10;">
+     <widget class="QFrame" name="frame_22">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>90</y>
+        <width>561</width>
+        <height>500</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>550</width>
+        <height>500</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background: qlineargradient(
+        x1:0, y1:0, x2:0, y2:1,
+        stop:0 #4b2a7f,
+        stop:1 #3b1f63
+    );
+    border-radius: 25px;</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::Shape::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Shadow::Raised</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <item>
+        <widget class="QLabel" name="label_39">
+         <property name="font">
+          <font>
+           <family>Segoe UI</family>
+           <pointsize>-1</pointsize>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>Book a table</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_40">
+         <property name="font">
+          <font>
+           <family>Segoe UI</family>
+           <pointsize>-1</pointsize>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>Guests</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QSpinBox" name="spinBox">
+         <property name="styleSheet">
+          <string notr="true">QSpinBox {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;        /* البنفسجي الأساسي */
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين (up/down buttons) */
+QSpinBox::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;  /* الخط الفاصل */
+    background-color: #EDE7F6;         /* بنفسجي فاتح */
+    border-top-right-radius: 6px;
+}
+
+QSpinBox::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم نفسه */
+QSpinBox::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;   /* لون السهم */
+}
+
+QSpinBox::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;      /* لون السهم */
+}
+
+/* لما تدوس */
+QSpinBox::up-button:pressed,
+QSpinBox::down-button:pressed {
+    background-color: #D1C4E9;          /* أغمق شوية عند الضغط */
+}</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_41">
+         <property name="font">
+          <font>
+           <family>Segoe UI</family>
+           <pointsize>-1</pointsize>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>Date</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QDateEdit" name="dateEdit">
+         <property name="styleSheet">
+          <string notr="true">QDateEdit {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين */
+QDateEdit::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-top-right-radius: 6px;
+}
+
+QDateEdit::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم */
+QDateEdit::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;
+}
+
+QDateEdit::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;
+}
+
+/* عند الضغط */
+QDateEdit::up-button:pressed,
+QDateEdit::down-button:pressed {
+    background-color: #D1C4E9;
+}</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_42">
+         <property name="font">
+          <font>
+           <family>Segoe UI</family>
+           <pointsize>-1</pointsize>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;</string>
+         </property>
+         <property name="text">
+          <string>Time</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTimeEdit" name="timeEdit">
+         <property name="styleSheet">
+          <string notr="true">QTimeEdit {
+    background-color: #ffffff;
+    border: 2px solid #5A2D91;
+    border-radius: 8px;
+    padding-right: 20px;
+    padding-left: 8px;
+    font-size: 14px;
+    color: #2E1A47;
+}
+
+/* السهمين */
+QTimeEdit::up-button {
+    subcontrol-origin: border;
+    subcontrol-position: top right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    border-bottom: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-top-right-radius: 6px;
+}
+
+QTimeEdit::down-button {
+    subcontrol-origin: border;
+    subcontrol-position: bottom right;
+    width: 18px;
+    border-left: 1px solid #5A2D91;
+    background-color: #EDE7F6;
+    border-bottom-right-radius: 6px;
+}
+
+/* شكل السهم */
+QTimeEdit::up-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 6px solid #5A2D91;
+}
+
+QTimeEdit::down-arrow {
+    image: none;
+    width: 8px;
+    height: 8px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #5A2D91;
+}
+
+/* عند الضغط */
+QTimeEdit::up-button:pressed,
+QTimeEdit::down-button:pressed {
+    background-color: #D1C4E9;
+}</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="pushButton_5">
+         <property name="font">
+          <font>
+           <family>Segoe UI</family>
+           <pointsize>-1</pointsize>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QPushButton {
+    background-color: #B0B0B0;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;   /* الحواف البيضاء */
+    padding: 6px 14px;
+}
+
+QPushButton:hover {
+    background-color: #9E9E9E;
+    border: 1px solid #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: #7E7E7E;
+    border: 1px solid #FFFFFF;
+}</string>
+         </property>
+         <property name="text">
+          <string>confirm booking</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QLabel" name="bookback">
+      <property name="geometry">
+       <rect>
+        <x>-20</x>
+        <y>-10</y>
+        <width>1111</width>
+        <height>661</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>550</width>
+        <height>500</height>
+       </size>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="pixmap">
+       <pixmap>../../../Untitled design.jpg</pixmap>
+      </property>
+      <property name="scaledContents">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <zorder>bookback</zorder>
+     <zorder>frame_22</zorder>
+    </widget>
+    <widget class="QWidget" name="receiptPage">
+     <widget class="QFrame" name="frame_23">
+      <property name="geometry">
+       <rect>
+        <x>240</x>
+        <y>80</y>
+        <width>621</width>
+        <height>500</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>550</width>
+        <height>500</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+    background-color: #4C2C82;   /* نفس درجة الصورة */
+    border-radius: 25px;
+</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::Shape::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Shadow::Raised</enum>
+      </property>
+      <widget class="QLabel" name="label_47">
+       <property name="geometry">
+        <rect>
+         <x>40</x>
+         <y>50</y>
+         <width>351</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_48">
+       <property name="geometry">
+        <rect>
+         <x>290</x>
+         <y>50</y>
+         <width>311</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+       </property>
+       <property name="text">
+        <string>l</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_49">
+       <property name="geometry">
+        <rect>
+         <x>40</x>
+         <y>90</y>
+         <width>401</width>
+         <height>101</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+       </property>
+       <property name="text">
+        <string>l</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_50">
+       <property name="geometry">
+        <rect>
+         <x>40</x>
+         <y>200</y>
+         <width>341</width>
+         <height>81</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+       </property>
+       <property name="text">
+        <string>l</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_51">
+       <property name="geometry">
+        <rect>
+         <x>40</x>
+         <y>280</y>
+         <width>361</width>
+         <height>61</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+       </property>
+       <property name="text">
+        <string>l</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_52">
+       <property name="geometry">
+        <rect>
+         <x>40</x>
+         <y>330</y>
+         <width>331</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+       </property>
+       <property name="text">
+        <string>l</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_53">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>390</y>
+         <width>271</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+       </property>
+       <property name="text">
+        <string>Thank You For You Reservation :)</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_54">
+       <property name="geometry">
+        <rect>
+         <x>220</x>
+         <y>370</y>
+         <width>201</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>10</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QLabel{color:#FFFDD0;
+font-weight:bold;}</string>
+       </property>
+       <property name="text">
+        <string>l</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_3">
+       <property name="geometry">
+        <rect>
+         <x>270</x>
+         <y>10</y>
+         <width>111</width>
+         <height>20</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #ffffff;
+</string>
+       </property>
+       <property name="text">
+        <string>The Receipt</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushButton_6">
+       <property name="geometry">
+        <rect>
+         <x>160</x>
+         <y>440</y>
+         <width>271</width>
+         <height>44</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>-1</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton {
+    background-color: #B0B0B0;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;   /* الحواف البيضاء */
+    padding: 6px 14px;
+}
+
+QPushButton:hover {
+    background-color: #9E9E9E;
+    border: 1px solid #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: #7E7E7E;
+    border: 1px solid #FFFFFF;
+}</string>
+       </property>
+       <property name="text">
+        <string>Back Home</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QLabel" name="receiptback">
+      <property name="geometry">
+       <rect>
+        <x>-20</x>
+        <y>0</y>
+        <width>1111</width>
+        <height>661</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>550</width>
+        <height>500</height>
+       </size>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="pixmap">
+       <pixmap>../../../Untitled design.jpg</pixmap>
+      </property>
+      <property name="scaledContents">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <zorder>receiptback</zorder>
+     <zorder>frame_23</zorder>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1324</width>
+     <height>25</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

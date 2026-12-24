@@ -1,0 +1,47 @@
+# Build output
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeCache.txt.prev
+cmake_install.cmake
+Makefile
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.lib
+*.exe
+*.pdb
+*.ilk
+*.exp
+
+# Qt generated files
+*_autogen/
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+.qt/
+.qtc_clangd/
+.qtcreator/
+qtcsettings.cmake
+*.user
+
+# CMake file API
+.cmake/
+
+# Test output
+Testing/
+
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Local config and secrets
+.env
+.env.*
+*.log

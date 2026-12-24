@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>login</class>
+ <widget class="QWidget" name="login">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1327</width>
+    <height>628</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QStackedWidget" name="stackedWidget">
+   <property name="geometry">
+    <rect>
+     <x>240</x>
+     <y>20</y>
+     <width>778</width>
+     <height>528</height>
+    </rect>
+   </property>
+   <property name="currentIndex">
+    <number>0</number>
+   </property>
+   <widget class="QWidget" name="page">
+    <property name="styleSheet">
+     <string notr="true">background-color: #F2E8D5;</string>
+    </property>
+    <widget class="QFrame" name="mainCard">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>50</y>
+       <width>431</width>
+       <height>411</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: #5B1525;
+border-radius: 32px;ul</string>
+     </property>
+     <property name="frameShape">
+      <enum>QFrame::Shape::StyledPanel</enum>
+     </property>
+     <property name="frameShadow">
+      <enum>QFrame::Shadow::Raised</enum>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout_2">
+      <item>
+       <widget class="QLabel" name="welcomeLabel">
+        <property name="styleSheet">
+         <string notr="true">color: #F6E9C7;
+font-size: 24px;
+font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:'baselGrotesk','baselGrotesk Fallback','ui-sans-serif','system-ui','sans-serif','Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol','Noto Color Emoji'; font-size:medium; color:#f4f0eb; background-color:#252523;&quot;&gt;Welcome, [User]&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignmentFlag::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="nameLabel">
+        <property name="styleSheet">
+         <string notr="true">#nameLabel {
+    color: #F6E9C7;
+    font-size: 16px;
+    font-weight: bold;
+}</string>
+        </property>
+        <property name="text">
+         <string>Name</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="nameEdit">
+        <property name="styleSheet">
+         <string notr="true">background-color: #FFFFFF;
+border: none;
+border-radius: 10px;
+padding: 6px 10px;
+color: #333333;
+font-size: 14px;</string>
+        </property>
+        <property name="placeholderText">
+         <string>Input</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="phoneLabel">
+        <property name="styleSheet">
+         <string notr="true">#phoneLabel {
+    color: #F6E9C7;
+    font-size: 16px;
+    font-weight: bold;
+}</string>
+        </property>
+        <property name="text">
+         <string>Phone Number</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="phoneEdit">
+        <property name="styleSheet">
+         <string notr="true">background-color: #FFFFFF;
+border: none;
+border-radius: 10px;
+padding: 6px 10px;
+color: #333333;
+font-size: 14px;</string>
+        </property>
+        <property name="placeholderText">
+         <string>Phone Number</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayout">
+        <item>
+         <widget class="QToolButton" name="orderToolButton">
+          <property name="minimumSize">
+           <size>
+            <width>150</width>
+            <height>150</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QToolButton {
+    background-color: #6B1E2F;
+    border: 2px solid #E3C15E;
+    border-radius: 75px;
+    color: #F6E9C7;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+QToolButton:hover {
+    background-color: #7A2236;
+    border: 2px solid #FFD66B;
+    color: #FFFFFF;
+}</string>
+          </property>
+          <property name="text">
+           <string>🛒
+Place Order</string>
+          </property>
+          <property name="toolButtonStyle">
+           <enum>Qt::ToolButtonStyle::ToolButtonTextOnly</enum>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QToolButton" name="reserveToolButton">
+          <property name="minimumSize">
+           <size>
+            <width>150</width>
+            <height>150</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QToolButton {
+    background-color: #6B1E2F;
+    border: 2px solid #E3C15E;
+    border-radius: 75px;
+    color: #F6E9C7;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+QToolButton:hover {
+    background-color: #7A2236;
+    border: 2px solid #FFD66B;
+    color: #FFFFFF;
+}</string>
+          </property>
+          <property name="text">
+           <string>🪑
+Book a Table</string>
+          </property>
+          <property name="toolButtonStyle">
+           <enum>Qt::ToolButtonStyle::ToolButtonTextOnly</enum>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+    <widget class="QLabel" name="footerLabel">
+     <property name="geometry">
+      <rect>
+       <x>220</x>
+       <y>490</y>
+       <width>381</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #4B2A20;
+font-size: 16px;
+font-weight: bold;
+background-color: transparent;</string>
+     </property>
+     <property name="text">
+      <string>Home | Menu | Reserve | Details</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="logoLabel">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>0</y>
+       <width>191</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: #4B2A20;
+font-size: 20px;
+font-weight: bold;</string>
+     </property>
+     <property name="text">
+      <string>alsony sampoooo</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="page_2"/>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
